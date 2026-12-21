@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "population": 5,
+  "sgo_c": 0.2,
+  "benchmark_dim": 5,
+  "benchmark_runs": 2,
+  "benchmark_budget": 20,
+  "outer_folds": 2,
+  "outer_repeats": 1,
+  "k_candidates": [1, 3],
+  "cbr_optimizers": ["SGO", "PSO", "GA", "BA", "ABC"],
+  "optimizer_runs": 1,
+  "optimizer_budget": 12,
+  "run_note": "Smoke test only."
+}

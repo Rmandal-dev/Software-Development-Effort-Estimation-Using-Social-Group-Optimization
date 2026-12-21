@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "population": 20,
+  "sgo_c": 0.2,
+  "benchmark_dim": 30,
+  "benchmark_runs": 30,
+  "benchmark_budget": 10000,
+  "outer_folds": 5,
+  "outer_repeats": 10,
+  "k_candidates": [1, 2, 3, 4, 5],
+  "cbr_optimizers": ["SGO", "PSO", "GA", "BA", "ABC"],
+  "optimizer_runs": 3,
+  "optimizer_budget": 2000,
+  "per_dataset_budget": {"china": 200},
+  "run_note": "Final settings; matches methodology Sections 4.6 and 4.8."
+}

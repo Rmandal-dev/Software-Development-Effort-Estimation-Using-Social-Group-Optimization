@@ -1,0 +1,42 @@
+{
+  "metric": "MMRE",
+  "alpha": 0.05,
+  "datasets": [
+    "albrecht",
+    "china",
+    "cocomo81",
+    "desharnais",
+    "kemerer",
+    "maxwell"
+  ],
+  "methods": [
+    "ABC_CBR",
+    "BA_CBR",
+    "EqualWeight_CBR",
+    "GA_CBR",
+    "PSO_CBR",
+    "SGO_CBR"
+  ],
+  "mean_values": {
+    "ABC_CBR": 1.1639137380081959,
+    "BA_CBR": 1.2474557636382768,
+    "EqualWeight_CBR": 1.4753876093782887,
+    "GA_CBR": 1.2078474407979933,
+    "PSO_CBR": 1.2087115699223083,
+    "SGO_CBR": 1.3320137469539546
+  },
+  "average_ranks": {
+    "ABC_CBR": 2.6666666666666665,
+    "BA_CBR": 3.5,
+    "EqualWeight_CBR": 3.0,
+    "GA_CBR": 3.5,
+    "PSO_CBR": 4.0,
+    "SGO_CBR": 4.333333333333333
+  },
+  "friedman_statistic": 3.238095238095241,
+  "friedman_p_value": 0.6633317750273726,
+  "nemenyi_q_alpha": 2.849705419610002,
+  "nemenyi_critical_difference": 3.0780336485566653,
+  "significant_pairs": [],
+  "posthoc_performed": false
+}
